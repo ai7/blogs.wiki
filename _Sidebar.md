@@ -1,0 +1,7 @@
+- [Home](Home)
+- Ubuntu
+  - [Install Ubuntu with LVM](01-install-with-lvm.md)
+  - [Create Data Partition with LVM](02-create-data-with-lvm.md)
+  - Upgrade Ubuntu with LVM
+- Tomato Firmware
+  - Setup Router as Simple Switch
